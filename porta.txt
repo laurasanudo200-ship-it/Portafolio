@@ -1,0 +1,12 @@
+portafolio
+│
+├── index.html
+├── projects.html
+│
+├── css
+│   └── styles.css
+│
+├── js
+│   └── script.js
+│
+└── img
